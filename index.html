@@ -79,18 +79,41 @@
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-image">
-                        <div class="project-image-placeholder project-1"></div>
+                        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+                            <defs>
+                                <linearGradient id="dbGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Database Server -->
+                            <rect x="150" y="50" width="100" height="140" rx="5" fill="url(#dbGrad1)" opacity="0.9"/>
+                            <rect x="160" y="60" width="80" height="15" rx="2" fill="white" opacity="0.3"/>
+                            <rect x="160" y="85" width="80" height="15" rx="2" fill="white" opacity="0.3"/>
+                            <rect x="160" y="110" width="80" height="15" rx="2" fill="white" opacity="0.3"/>
+                            <rect x="160" y="135" width="80" height="15" rx="2" fill="white" opacity="0.3"/>
+                            <rect x="160" y="160" width="80" height="15" rx="2" fill="white" opacity="0.3"/>
+                            <!-- Connection Lines -->
+                            <line x1="100" y1="120" x2="150" y2="120" stroke="white" stroke-width="2" opacity="0.5"/>
+                            <line x1="250" y1="120" x2="300" y2="120" stroke="white" stroke-width="2" opacity="0.5"/>
+                            <!-- Left Node -->
+                            <circle cx="100" cy="120" r="15" fill="white" opacity="0.4"/>
+                            <circle cx="100" cy="120" r="8" fill="white"/>
+                            <!-- Right Node -->
+                            <circle cx="300" cy="120" r="15" fill="white" opacity="0.4"/>
+                            <circle cx="300" cy="120" r="8" fill="white"/>
+                        </svg>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">웹 애플리케이션</h3>
+                        <h3 class="project-title">데이터베이스 관리</h3>
                         <p class="project-description">
-                            모던한 UI/UX를 적용한 반응형 웹 애플리케이션입니다. 
-                            사용자 친화적인 인터페이스와 뛰어난 성능을 제공합니다.
+                            데이터베이스 성능 최적화 및 관리 시스템입니다. 
+                            효율적인 쿼리 튜닝과 모니터링을 통해 안정적인 데이터 서비스를 제공합니다.
                         </p>
                         <div class="project-tags">
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">JavaScript</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Oracle</span>
+                            <span class="tag">MySQL</span>
                         </div>
                         <a href="#" class="project-link">자세히 보기 →</a>
                     </div>
@@ -98,18 +121,44 @@
 
                 <div class="project-card">
                     <div class="project-image">
-                        <div class="project-image-placeholder project-2"></div>
+                        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+                            <defs>
+                                <linearGradient id="chartGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Chart Background -->
+                            <rect x="50" y="30" width="300" height="190" rx="5" fill="url(#chartGrad1)" opacity="0.9"/>
+                            <!-- Bar Chart -->
+                            <rect x="80" y="150" width="30" height="50" fill="white" opacity="0.8"/>
+                            <rect x="130" y="120" width="30" height="80" fill="white" opacity="0.8"/>
+                            <rect x="180" y="100" width="30" height="100" fill="white" opacity="0.8"/>
+                            <rect x="230" y="130" width="30" height="70" fill="white" opacity="0.8"/>
+                            <rect x="280" y="110" width="30" height="90" fill="white" opacity="0.8"/>
+                            <!-- Line Chart -->
+                            <polyline points="80,180 130,150 180,130 230,160 280,140" 
+                                     fill="none" stroke="white" stroke-width="3" opacity="0.6"/>
+                            <circle cx="80" cy="180" r="4" fill="white"/>
+                            <circle cx="130" cy="150" r="4" fill="white"/>
+                            <circle cx="180" cy="130" r="4" fill="white"/>
+                            <circle cx="230" cy="160" r="4" fill="white"/>
+                            <circle cx="280" cy="140" r="4" fill="white"/>
+                            <!-- Pie Chart -->
+                            <circle cx="320" cy="80" r="40" fill="none" stroke="white" stroke-width="8" opacity="0.6"/>
+                            <path d="M 320 40 A 40 40 0 0 1 340 60 L 320 60 Z" fill="white" opacity="0.8"/>
+                        </svg>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">모바일 앱</h3>
+                        <h3 class="project-title">데이터 분석</h3>
                         <p class="project-description">
-                            직관적인 디자인과 부드러운 애니메이션을 갖춘 모바일 애플리케이션입니다. 
-                            다양한 디바이스에서 최적화된 경험을 제공합니다.
+                            비즈니스 인사이트를 제공하는 데이터 분석 솔루션입니다. 
+                            다양한 차트와 시각화를 통해 데이터의 패턴과 트렌드를 명확하게 파악할 수 있습니다.
                         </p>
                         <div class="project-tags">
-                            <span class="tag">React</span>
-                            <span class="tag">TypeScript</span>
-                            <span class="tag">API</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Tableau</span>
+                            <span class="tag">Power BI</span>
                         </div>
                         <a href="#" class="project-link">자세히 보기 →</a>
                     </div>
@@ -117,18 +166,55 @@
 
                 <div class="project-card">
                     <div class="project-image">
-                        <div class="project-image-placeholder project-3"></div>
+                        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+                            <defs>
+                                <linearGradient id="modelGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <!-- ERD Tables -->
+                            <!-- Table 1 -->
+                            <rect x="50" y="50" width="100" height="80" rx="3" fill="url(#modelGrad1)" opacity="0.9" stroke="white" stroke-width="2"/>
+                            <rect x="55" y="55" width="90" height="20" fill="white" opacity="0.3"/>
+                            <line x1="55" y1="75" x2="145" y2="75" stroke="white" stroke-width="1" opacity="0.5"/>
+                            <rect x="60" y="80" width="80" height="12" fill="white" opacity="0.2" rx="1"/>
+                            <rect x="60" y="95" width="80" height="12" fill="white" opacity="0.2" rx="1"/>
+                            <rect x="60" y="110" width="80" height="12" fill="white" opacity="0.2" rx="1"/>
+                            <!-- Table 2 -->
+                            <rect x="250" y="50" width="100" height="80" rx="3" fill="url(#modelGrad1)" opacity="0.9" stroke="white" stroke-width="2"/>
+                            <rect x="255" y="55" width="90" height="20" fill="white" opacity="0.3"/>
+                            <line x1="255" y1="75" x2="345" y2="75" stroke="white" stroke-width="1" opacity="0.5"/>
+                            <rect x="260" y="80" width="80" height="12" fill="white" opacity="0.2" rx="1"/>
+                            <rect x="260" y="95" width="80" height="12" fill="white" opacity="0.2" rx="1"/>
+                            <rect x="260" y="110" width="80" height="12" fill="white" opacity="0.2" rx="1"/>
+                            <!-- Table 3 -->
+                            <rect x="150" y="150" width="100" height="80" rx="3" fill="url(#modelGrad1)" opacity="0.9" stroke="white" stroke-width="2"/>
+                            <rect x="155" y="155" width="90" height="20" fill="white" opacity="0.3"/>
+                            <line x1="155" y1="175" x2="245" y2="175" stroke="white" stroke-width="1" opacity="0.5"/>
+                            <rect x="160" y="180" width="80" height="12" fill="white" opacity="0.2" rx="1"/>
+                            <rect x="160" y="195" width="80" height="12" fill="white" opacity="0.2" rx="1"/>
+                            <rect x="160" y="210" width="80" height="12" fill="white" opacity="0.2" rx="1"/>
+                            <!-- Relationship Lines -->
+                            <line x1="150" y1="90" x2="200" y2="150" stroke="white" stroke-width="2" opacity="0.6" marker-end="url(#arrowhead)"/>
+                            <line x1="250" y1="90" x2="200" y2="150" stroke="white" stroke-width="2" opacity="0.6" marker-end="url(#arrowhead)"/>
+                            <defs>
+                                <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                                    <polygon points="0 0, 10 3, 0 6" fill="white" opacity="0.6"/>
+                                </marker>
+                            </defs>
+                        </svg>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">대시보드 시스템</h3>
+                        <h3 class="project-title">데이터 모델링</h3>
                         <p class="project-description">
-                            실시간 데이터 시각화와 분석 기능을 제공하는 대시보드 시스템입니다. 
-                            복잡한 데이터를 쉽게 이해할 수 있도록 설계되었습니다.
+                            효율적인 데이터베이스 스키마 설계 및 ERD 모델링 프로젝트입니다. 
+                            정규화와 성능을 고려한 최적의 데이터 구조를 설계합니다.
                         </p>
                         <div class="project-tags">
-                            <span class="tag">Vue.js</span>
-                            <span class="tag">Chart.js</span>
-                            <span class="tag">Node.js</span>
+                            <span class="tag">ERD</span>
+                            <span class="tag">데이터 모델링</span>
+                            <span class="tag">스키마 설계</span>
                         </div>
                         <a href="#" class="project-link">자세히 보기 →</a>
                     </div>

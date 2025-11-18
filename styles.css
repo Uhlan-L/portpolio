@@ -359,6 +359,10 @@ body {
     height: 250px;
     overflow: hidden;
     position: relative;
+    background: var(--bg-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .project-image-placeholder {
@@ -371,6 +375,16 @@ body {
 
 .project-card:hover .project-image-placeholder {
     transform: scale(1.1);
+}
+
+.project-svg {
+    width: 100%;
+    height: 100%;
+    transition: var(--transition);
+}
+
+.project-card:hover .project-svg {
+    transform: scale(1.05);
 }
 
 .project-1 {
